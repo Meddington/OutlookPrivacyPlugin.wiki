@@ -1,0 +1,1 @@
+ * https://github.com/dejavusecurity/OutlookPrivacyPlugin/wiki/Installation-Issues[Installation Issues]

@@ -1,0 +1,2 @@
+http://stackoverflow.com/questions/4657684/nicely-reading-outlook-mailitem-properties
+http://blogs.msdn.com/b/zainnab/archive/2008/07/01/using-visual-studio-2008-vsto-outlook-to-pull-out-rfc-822-header-data.aspx

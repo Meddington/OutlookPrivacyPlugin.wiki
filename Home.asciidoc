@@ -1,5 +1,5 @@
  * https://github.com/dejavusecurity/OutlookPrivacyPlugin/wiki/Installation-Issues[Installation Issues]
- * https://github.com/dejavusecurity/OutlookPrivacyPlugin/wiki/Trouble-Shooting[Trouble Shooting]
+ * https://github.com/dejavusecurity/OutlookPrivacyPlugin/wiki/Trouble-Shooting[Troubleshooting]
  * https://github.com/dejavusecurity/OutlookPrivacyPlugin/wiki/Crypto-Design-and-Usage[Crypto Design and Usage]
 
 

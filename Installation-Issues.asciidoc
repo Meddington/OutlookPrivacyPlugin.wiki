@@ -2,13 +2,15 @@
 
 OPP has been tested on the following configurations:
 
-Windows 7 x86/x64
-Windows 8.1 x86/x64
-Windows 10 x64
+.OS
+ * Windows 7 x86/x64
+ * Windows 8.1 x86/x64
+ * Windows 10 x64
 
-Outlook 2010
-Outlook 2013 -- No Preview pain support
-Outlook 2016 -- No Preview pain support
+.Outlook
+ * Outlook 2010
+ * Outlook 2013 -- No Preview pain support
+ * Outlook 2016 -- No Preview pain support
 
 == Installing for all users
 

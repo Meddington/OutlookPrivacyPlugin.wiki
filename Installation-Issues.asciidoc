@@ -9,8 +9,8 @@ OPP has been tested on the following configurations:
 
 .Outlook
  * Outlook 2010
- * Outlook 2013 -- No Preview pain support
- * Outlook 2016 -- No Preview pain support
+ * Outlook 2013 -- No Preview pane support
+ * Outlook 2016 -- No Preview pane support
 
 == Installing for all users
 

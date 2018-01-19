@@ -1,7 +1,7 @@
 === Configuration system failed to initialize
 
-. Navigate to %appdata%\outlokprivacyplugin
+. Navigate to %APPDATA%\OutlookPrivacyPlugin
 . Open file called log.txt
-. In the exception there is another config file mentioned. Deleted this file.
-. Restart outlook
+. In the exception there is another config file mentioned. Delete this file.
+. Restart Outlook
 
